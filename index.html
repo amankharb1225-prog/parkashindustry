@@ -13,7 +13,10 @@
 <meta property="og:description" content="Cages, fencing, cooling and ventilation for poultry farms. Factory prices from Safidon, Haryana. Export enquiries welcome.">
 <meta property="og:url" content="https://parkashindustry.com/">
 <meta property="og:image" content="https://5.imimg.com/data5/SELLER/Default/2025/9/545536049/MI/MQ/LZ/60024860/chicken-cage-500x500.jpg">
+<meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://parkashindustry.com/">
+<link rel="alternate" hreflang="x-default" href="https://parkashindustry.com/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,6 +40,10 @@ a{color:inherit}
 button{font:inherit;color:inherit}
 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 svg.fill{fill:currentColor;stroke:none}
+.topbar label.cur{display:inline-flex;grid-template-columns:none;align-items:center;gap:6px;margin:0;font-size:12.5px;font-weight:500;color:#AEB4BD;white-space:nowrap}
+.topbar label.cur select{width:auto;min-width:0;min-height:0;height:24px;font-size:12.5px;font-weight:700;color:#fff;background:#2C313A;border:1px solid #4A515C;border-radius:6px;padding:0 6px;line-height:22px;cursor:pointer}
+.topbar label.cur select:focus{border-color:var(--o);box-shadow:none}
+.topbar label.cur select option{color:#23272E;background:#fff}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--o)}
 .eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
@@ -464,7 +471,7 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
 <div class="topbar">
   <div class="wrap">
     <span><b>Export enquiries welcome</b><span class="hide-md"> · Written quotes within one working day</span></span>
-    <span class="tb-r"><span class="hide-md"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Open daily 8 AM – 5 PM</span><a href="tel:+919817475759">+91 98174 75759</a></span>
+    <span class="tb-r"><span class="hide-md"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Open daily 8 AM – 5 PM IST</span><label class="cur" title="Approximate conversion. Final quotes are confirmed in writing."><span class="hide-md">Prices in</span><select id="curSel" aria-label="Show prices in"><option value="INR">₹ INR</option><option value="USD">$ USD</option><option value="AED">AED</option><option value="SAR">SAR</option></select></label><a href="tel:+919817475759">+91 98174 75759</a></span>
   </div>
 </div>
 
@@ -497,7 +504,7 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
   <div class="wrap">
     <div>
       <span class="pill"><b>SINCE 2018</b> Poultry equipment manufacturer · Safidon, Haryana</span>
-      <h1>Factory-made poultry <span class="rot" aria-hidden="true"><span class="on">cages</span><span>fencing</span><span>cooling</span><span>ventilation</span></span><span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">equipment</span> for India&rsquo;s farms.</h1>
+      <h1>Factory-made poultry <span class="rot" aria-hidden="true"><span class="on">cages</span><span>fencing</span><span>cooling</span><span>ventilation</span></span><span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">equipment</span> for farms in India &amp; abroad.</h1>
       <p class="sub">Layer, brooder and grower cages, chain link fencing, cooling pads, exhaust fans and feeders. One manufacturer for the whole shed, at factory prices, for farms across India and abroad.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#quote-builder">Calculate your price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -610,6 +617,7 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
         <div class="qline"><span>Quantity</span><b id="qQ">–</b></div>
         <div class="qtotal"><span>Estimated total</span><b id="qTotal">–</b></div>
         <p class="qnote">Ex-works estimate. GST, freight and custom sizes are added on your written quote.</p>
+        <p class="qnote" id="curNote" hidden></p>
         <p class="qwarn" id="qWarn" hidden></p>
       </div>
       <div class="qbtns">
@@ -903,7 +911,7 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
       <span class="eyebrow">Visit the factory</span>
       <h2>Find us in <em>Tito Kheri</em>, Safidon</h2>
       <p class="lead">Buyers are welcome to visit the unit and see cages being made before ordering.</p>
-      <p style="margin-top:16px"><span class="open-now" id="openNow">Open today 8 AM – 5 PM</span></p>
+      <p style="margin-top:16px"><span class="open-now" id="openNow">Open today 8 AM – 5 PM IST</span></p>
       <dl class="hours">
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><dt>Open</dt><dd>Every day, Monday to Sunday</dd></div>
         <div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><dt>Timings</dt><dd>8:00 AM – 5:00 PM</dd></div>
@@ -939,6 +947,8 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
       </label>
       <label>Quantity<input name="qty" placeholder="e.g. 5,000 pieces"></label>
       <label class="full">Country and city<input name="place" placeholder="e.g. Hisar, India or Riyadh, Saudi Arabia"></label>
+      <label>Delivery terms<select name="terms"><option>Not sure yet</option><option>Ex-works (collect from factory)</option><option>Delivered in India</option><option>FOB Indian port</option><option>CIF / CFR to my port</option></select></label>
+      <label>Needed by<input name="when" placeholder="e.g. March 2027"></label>
       <label class="full">Details<textarea name="details" placeholder="Model, sizes, tiers, delivery timeline…"></textarea></label>
       <div class="form-actions">
         <button class="btn btn-wa" type="submit" data-via="wa"><svg viewBox="0 0 32 32" aria-hidden="true" class="fill"><path d="M16 3a13 13 0 00-11.2 19.6L3 29l6.6-1.7A13 13 0 1016 3zm0 23.6a10.6 10.6 0 01-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1116 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 01-2.6-1.6 9.7 9.7 0 01-1.8-2.2c-.2-.3 0-.5.1-.7l.5-.6.3-.5a.6.6 0 000-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 00-.9.4 3.7 3.7 0 00-1.1 2.7 6.5 6.5 0 001.3 3.4 14.6 14.6 0 005.7 5c2.1.9 2.9 1 4 .8a3.3 3.3 0 002.2-1.5 2.7 2.7 0 00.2-1.5c-.1-.1-.3-.2-.6-.4z"/></svg> Send on WhatsApp</button>
@@ -995,7 +1005,10 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function $(s,c){return (c||document).querySelector(s)}
   function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
-  function inr(n){return '₹'+Math.round(n).toLocaleString('en-IN')}
+  var USDINR=92.9, RATES={INR:1,USD:1/USDINR,AED:3.6725/USDINR,SAR:3.75/USDINR}, SYM={INR:'₹',USD:'US$',AED:'AED ',SAR:'SAR '}, CUR='INR';
+  function inrOnly(n){return '₹'+Math.round(n).toLocaleString('en-IN')}
+  function money(n){if(CUR==='INR')return inrOnly(n);var v=n*RATES[CUR],d=v<100?2:0;return '≈ '+SYM[CUR]+v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+  function inr(n){return money(n)}
 
   /* menu */
   var mb=$('#menuBtn'),menu=$('#menu');
@@ -1060,7 +1073,7 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
     $('#qQ').textContent=q.toLocaleString('en-IN')+' '+u;
     $('#qTotal').textContent=q?inr(p*q):'–';
     if(moq&&q&&q<moq){qwarn.hidden=false;qwarn.textContent='Minimum order for this model is '+moq.toLocaleString('en-IN')+' '+u+'. Smaller quantities may be possible on request.'}else qwarn.hidden=true;
-    var msg='Hello Parkash Industries, I would like a quote.\n\nProduct: '+o.value+' ('+o.dataset.cat+')\nQuantity: '+q.toLocaleString('en-IN')+' '+u+'\nWebsite estimate: '+(q?inr(p*q):'-')+' (ex-works, excl. GST & freight)\n\nMy location: ';
+    var msg='Hello Parkash Industries, I would like a quote.\n\nProduct: '+o.value+' ('+o.dataset.cat+')\nQuantity: '+q.toLocaleString('en-IN')+' '+u+'\nWebsite estimate: '+(q?inrOnly(p*q)+(CUR!=='INR'?' ('+money(p*q)+')':''):'-')+' (ex-works, excl. GST & freight)\n\nMy location: ';
     qwa.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
   }
   qp.addEventListener('change',function(){var m=+qp.options[qp.selectedIndex].dataset.moq;if(m)qq.value=m;calc()});
@@ -1078,7 +1091,7 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
   var f=$('#quote');
   function send(via){
     if(!f.name.value.trim()||!f.contact.value.trim()){(f.name.value.trim()?f.contact:f.name).focus();f.reportValidity&&f.reportValidity();return}
-    var msg='Hello Parkash Industries, I would like a quote.\n\nName: '+f.name.value+'\nContact: '+f.contact.value+'\nProduct: '+f.product.value+'\nQuantity: '+(f.qty.value||'-')+'\nLocation: '+(f.place.value||'-')+'\nDetails: '+(f.details.value||'-');
+    var msg='Hello Parkash Industries, I would like a quote.\n\nName: '+f.name.value+'\nContact: '+f.contact.value+'\nProduct: '+f.product.value+'\nQuantity: '+(f.qty.value||'-')+'\nLocation: '+(f.place.value||'-')+'\nDelivery terms: '+f.terms.value+'\nNeeded by: '+(f.when.value||'-')+(CUR!=='INR'?'\nPreferred currency: '+CUR:'')+'\nDetails: '+(f.details.value||'-');
     if(via==='mail')location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Quote request: '+f.product.value)+'&body='+encodeURIComponent(msg);
     else window.open('https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg),'_blank','noopener');
   }
@@ -1092,6 +1105,28 @@ footer{background:var(--c2);color:#AEB4BD;font-size:14.5px}
   $('#lbClose').addEventListener('click',close);
   lb.addEventListener('click',function(e){if(e.target===lb)close()});
   addEventListener('keydown',function(e){if(e.key==='Escape'&&!lb.hidden)close()});
+
+  /* currency */
+  (function(){
+    var sel=$('#curSel'); if(!sel)return;
+    var re=/₹\s?([\d,]+(?:\.\d+)?)/g, opts=[], spans=[];
+    $$('option').forEach(function(o){if(o.text.indexOf('₹')>-1){o.dataset.orig=o.text;opts.push(o)}});
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|OPTION|TEXTAREA)$/.test(p.nodeName)||p.closest('#qRate,#qTotal,#curSel'))return NodeFilter.FILTER_REJECT;return n.nodeValue.indexOf('₹')>-1?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});
+    var nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+    nodes.forEach(function(n){var t=n.nodeValue,frag=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
+      while((m=re.exec(t))){frag.appendChild(document.createTextNode(t.slice(last,m.index)));var sp=document.createElement('span');sp.className='px';sp.dataset.inr=m[1].replace(/,/g,'');sp.textContent=m[0];spans.push(sp);frag.appendChild(sp);last=re.lastIndex}
+      frag.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(frag,n)});
+    function apply(c){CUR=RATES[c]?c:'INR';sel.value=CUR;
+      spans.forEach(function(sp){sp.textContent=CUR==='INR'?inrOnly(+sp.dataset.inr):money(+sp.dataset.inr)});
+      opts.forEach(function(o){o.text=CUR==='INR'?o.dataset.orig:o.dataset.orig.replace(re,function(a,v){return money(+v.replace(/,/g,''))})});
+      var cn=$('#curNote');if(cn){cn.hidden=CUR==='INR';cn.textContent='Shown in '+CUR+' at an approximate rate of ₹'+USDINR+' = US$1 (December 2026). Your written quote confirms the final price and currency.'}
+      var q=$('#qQty');if(q)q.dispatchEvent(new Event('input'));
+      try{localStorage.setItem('pi_cur',CUR)}catch(e){}}
+    sel.addEventListener('change',function(){apply(sel.value)});
+    var saved=null;try{saved=localStorage.getItem('pi_cur')}catch(e){}
+    if(!saved){try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';saved=/Kolkata|Calcutta/.test(tz)?'INR':/Dubai|Muscat/.test(tz)?'AED':/Riyadh/.test(tz)?'SAR':tz?'USD':'INR'}catch(e){saved='INR'}}
+    apply(saved);
+  })();
 
   /* open now (IST) */
   var on=$('#openNow');
